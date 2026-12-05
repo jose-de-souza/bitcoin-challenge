@@ -1,0 +1,70 @@
+# ---- Secrets & credentials (never commit) ----
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.der
+id_rsa*
+id_ed25519*
+*.gpg
+*.asc
+.env
+.env.*
+*.env
+secrets.*
+credentials*
+*credentials*
+*.token
+.netrc
+.npmrc
+*.pat
+.github-token
+google-services.json
+*-publisher.json
+service-account*.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---- Monkey runtime output (regenerated locally) ----
+found.txt
+solver/monkey.err
+
+# ---- OS / editor cruft ----
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.history/
+
+# ---- Logs & temp ----
+*.log
+*.tmp
+*.bak
+tmp/
+scratch/

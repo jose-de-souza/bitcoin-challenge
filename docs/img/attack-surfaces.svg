@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-label="Red-team scorecard of attack surfaces">
+  <rect width="1100" height="620" fill="#0a0d13"/>
+
+  <text x="40" y="46" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="700" fill="#e7edf7">Red-team: every known attack surface</text>
+  <text x="40" y="74" font-family="system-ui, sans-serif" font-size="15" fill="#93a0b4">6 independent probes &#183; both curves &#183; verdict unanimous</text>
+
+  <!-- zebra rows -->
+  <rect x="41" y="134" width="1018" height="68" fill="#121722"/>
+  <rect x="41" y="202" width="1018" height="68" fill="#0e131c"/>
+  <rect x="41" y="270" width="1018" height="68" fill="#121722"/>
+  <rect x="41" y="338" width="1018" height="68" fill="#0e131c"/>
+  <rect x="41" y="406" width="1018" height="68" fill="#121722"/>
+  <rect x="41" y="474" width="1018" height="68" fill="#0e131c"/>
+
+  <!-- header -->
+  <rect x="40" y="100" width="1020" height="34" fill="#0f141d"/>
+  <text x="62" y="122" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#6b7687">ATTACK SURFACE</text>
+  <text x="312" y="122" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#6b7687">WHAT IT NEEDS</text>
+  <text x="790" y="122" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#6b7687">SECP256K1</text>
+  <text x="960" y="122" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="1" fill="#6b7687">QSECP1024K1</text>
+
+  <line x1="300" y1="100" x2="300" y2="542" stroke="#1a2230"/>
+  <line x1="700" y1="100" x2="700" y2="542" stroke="#1a2230"/>
+  <rect x="40" y="100" width="1020" height="442" rx="10" fill="none" stroke="#222b3a"/>
+
+  <!-- row labels -->
+  <g font-family="system-ui, sans-serif">
+    <text x="62" y="174" font-size="16" font-weight="600" fill="#e7edf7">Pohlig&#8211;Hellman</text>
+    <text x="312" y="174" font-size="13.5" fill="#93a0b4">smooth group order</text>
+    <text x="62" y="242" font-size="16" font-weight="600" fill="#e7edf7">MOV / Frey&#8211;R&#252;ck</text>
+    <text x="312" y="242" font-size="13.5" fill="#93a0b4">small embedding degree</text>
+    <text x="62" y="310" font-size="16" font-weight="600" fill="#e7edf7">Smart / SSSA</text>
+    <text x="312" y="310" font-size="13.5" fill="#93a0b4">anomalous curve (#E = p)</text>
+    <text x="62" y="378" font-size="16" font-weight="600" fill="#e7edf7">Weil descent / CM</text>
+    <text x="312" y="378" font-size="13.5" fill="#93a0b4">exploitable structure</text>
+    <text x="62" y="446" font-size="16" font-weight="600" fill="#e7edf7">Small / structured key</text>
+    <text x="312" y="446" font-size="13.5" fill="#93a0b4">weak private scalar</text>
+    <text x="62" y="514" font-size="16" font-weight="600" fill="#e7edf7">Parameter fault</text>
+    <text x="312" y="514" font-size="13.5" fill="#93a0b4">bad transcription</text>
+  </g>
+
+  <!-- green "blocked" badges: drawn check + text, in both curve columns, all 6 rows -->
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#39c07a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- row 1 y=150 -->
+    <rect x="744" y="150" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 752,166 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="800" y="171" text-anchor="middle">blocked</text>
+    <rect x="914" y="150" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 922,166 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="970" y="171" text-anchor="middle">blocked</text>
+    <!-- row 2 y=218 -->
+    <rect x="744" y="218" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 752,234 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="800" y="239" text-anchor="middle">blocked</text>
+    <rect x="914" y="218" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 922,234 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="970" y="239" text-anchor="middle">blocked</text>
+    <!-- row 3 y=286 -->
+    <rect x="744" y="286" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 752,302 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="800" y="307" text-anchor="middle">blocked</text>
+    <rect x="914" y="286" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 922,302 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="970" y="307" text-anchor="middle">blocked</text>
+    <!-- row 4 y=354 -->
+    <rect x="744" y="354" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 752,370 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="800" y="375" text-anchor="middle">blocked</text>
+    <rect x="914" y="354" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 922,370 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="970" y="375" text-anchor="middle">blocked</text>
+    <!-- row 5 y=422 -->
+    <rect x="744" y="422" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 752,438 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="800" y="443" text-anchor="middle">blocked</text>
+    <rect x="914" y="422" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 922,438 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="970" y="443" text-anchor="middle">blocked</text>
+    <!-- row 6 y=490 -->
+    <rect x="744" y="490" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 752,506 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="800" y="511" text-anchor="middle">blocked</text>
+    <rect x="914" y="490" width="92" height="32" rx="16" fill="#0e2a1e" stroke="#1f5e42"/><path d="M 922,506 l 4.5,5.5 l 10,-12" fill="none" stroke="#39c07a" stroke-width="2.6"/><text x="970" y="511" text-anchor="middle">blocked</text>
+  </g>
+
+  <text x="40" y="582" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700" fill="#39c07a">Result: reduces to generic ECDLP &#8212; ~2&#185;&#178;&#8312; and ~2&#8309;&#185;&#178;. No shortcut exists.</text>
+</svg>

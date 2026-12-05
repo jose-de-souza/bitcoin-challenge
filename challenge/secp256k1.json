@@ -1,0 +1,20 @@
+{
+  "name": "secp256k1",
+  "description": "Standard Koblitz curve y^2 = x^3 + 7 used by Bitcoin and many other systems. Domain parameters are the canonical SEC2 constants and are known-correct. The target point Q is the K1 challenge value.",
+  "nominal_classical_security_bits": 128,
+  "source_verified": true,
+  "field_bits": 256,
+  "equation": "y^2 = x^3 + a*x + b (mod p)",
+  "p": "0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F",
+  "a": "0x0",
+  "b": "0x7",
+  "Gx": "0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798",
+  "Gy": "0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8",
+  "n": "0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141",
+  "h": "0x1",
+  "target": {
+    "label": "K1-secp256k1",
+    "Qx": "0x7b49ba4f52738f98f03dea7893c9dd282f466177b787b71af29d975b1a269863",
+    "Qy": "0xf82f0776bfa6ed1843bcb64772b6250ccc60372221625822bffc035435032415"
+  }
+}
